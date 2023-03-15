@@ -5,6 +5,9 @@
 
 ## FAQ
 
+### Will I get banned for using this?
+15/3/2023 Update: There have been reports and witnesses of warning systems in place by Riot regarding the farmer. By using this tool you may risk a shadowban or an account termination. Use this tool at your OWN risk. Watch this video for details: https://www.youtube.com/watch?v=DeKE3a8EV5c
+
 ### What username and password am I supposed to write in the config.yaml?
 The username and password is the same as you use to log in to the League of legends client and on lolesports.com.
 Refer to the [Configuration](Configuration) page for more information on the config file.
@@ -60,9 +63,6 @@ Sometimes Windows might try to protect you from unknown programs, however that i
 ### Is the program safe to run?
 This is an open-source project, you can check the code yourself if you are concerned this is a virus. 
 In addition to that, your login information is only stored in your config.yaml file and it is only used to log in into the website. The program does not send any information to any other server than the ones of lolesports.com and the Riot Authentication server.
-
-### Will I get banned for using this?
-There has not been any reports of people getting banned for using this program. However, at any point in time, Riot can change that. If you are concerned about getting banned, you can use the old version of the program found here: https://github.com/LeagueOfPoro/EsportsCapsuleFarmer/
 
 ### Which operating systems are supported?
 Windows 10 and 11. Windows 8 is known to work but not natively supported. Anything else may require you to install Python manually and run the program directly from the source code. Locate the "Advanced Installation Guides" in the sidebar for more information.
